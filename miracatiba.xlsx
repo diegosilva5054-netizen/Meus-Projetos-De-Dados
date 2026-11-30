@@ -1,12 +1,1 @@
-1. Projeto Miracatiba (miracatiba.xlsx)
-📈🚍 Projeto Intervias_Miracatiba | Excel Intermediário
 
-Dando continuidade ao projeto que iniciei em SQL e levei para o Power BI, agora desenvolvi uma versão no Excel, voltada à análise e controle de dados operacionais. 💡
-
-Utilizei funções avançadas, validação de dados, automação e tabelas dinâmicas para tornar a análise mais interativa e eficiente.
-🛠️ Principais recursos e funções aplicados:
-
-    PROCX / PROCV
-    CONT.SE / SOMASE / MÉDIASE
-    Validação de Dados
-    Tabelas Dinâmicas
