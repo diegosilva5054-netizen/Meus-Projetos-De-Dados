@@ -6,6 +6,20 @@ Bem-vindo(a) ao meu repositório de projetos! Aqui apresento soluções em anál
 
 ## 📁 Projetos Incluídos
 
+🎯 DASHBOARD DE RECURSOS HUMANOS  📋
+
+🍌 VALENTE ALIMENTOS 🍉
+
+A Valente Alimentos é uma distribuidora de alimentos fundada em 2018, com sede em Campinas/SP. A empresa atende supermercados, padarias e restaurantes em toda a região metropolitana, operando com entregas diárias e alto volume logístico.
+
+Atualmente, a empresa possui cerca de 30 colaboradores distribuídos entre os setores de Logística, Estoque, Comercial e Administrativo.
+
+Como a operação possui diferentes rotinas operacionais e frequentemente exige horas extras, o RH precisa acompanhar constantemente jornadas, banco de horas e possíveis excessos de carga horária.
+
+Nos últimos meses, o crescimento da operação aumentou significativamente a complexidade do controle de jornada dos funcionários.
+
+<img width="1393" height="781" alt="Captura de Tela (599)" src="https://github.com/user-attachments/assets/8d4c0b9c-a828-4b9f-892a-43ec819bfbec" />
+
 ### 1. Projeto Miracatiba (`miracatiba.xlsx`)
 
 # 📈🚍 Projeto Intervias_Miracatiba | Excel Intermediário
